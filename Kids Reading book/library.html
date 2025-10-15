@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kids’ Reading Book</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #001f3f;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo */
+.logo img {
+  width: 60px;
+  height: auto;
+}
+
+/* Nav Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #ff851b;
+}
+
+/* Login Button */
+.login-btn {
+  background-color: #ff851b;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  color: #fff;
+  transition: background 0.3s;
+}
+
+.login-btn:hover {
+  background-color: #ffa34d;
+}
+
+/* Hamburger Menu (Hidden by default) */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.bar {
+  height: 3px;
+  width: 25px;
+  background-color: #fff;
+  margin: 4px 0;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    left: -100%;
+    background-color: #001f3f;
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+    transition: left 0.3s ease-in-out;
+  }
+
+  .nav-links.active {
+    left: 0;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .nav-links li {
+    padding: 1rem 0;
+  }
+}
+
+/* Optional: Menu Animation */
+.menu-toggle.open .bar:nth-child(1) {
+  transform: rotate(45deg) translateY(8px);
+}
+.menu-toggle.open .bar:nth-child(2) {
+  opacity: 0;
+}
+.menu-toggle.open .bar:nth-child(3) {
+  transform: rotate(-45deg) translateY(-8px);
+}
+  /* === Navbar === */
+    nav {
+      background-color: #002b5c;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .logo {
+      font-size: 1.5rem;
+      color: #fff;
+      font-weight: bold;
+    }
+    .nav-links {
+      display: flex;
+      gap: 1.5rem;
+    }
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .login-btn {
+      background-color: #ff7f00;
+      color: white;
+      padding: 0.5rem 1rem;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+
+    /* === Toggle button (mobile) === */
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+    .menu-toggle span {
+      height: 3px;
+      width: 25px;
+      background: white;
+      margin: 4px 0;
+    }
+
+    /* === Hero Section === */
+    .welcome {
+      text-align: center;
+      padding: 3rem 1rem;
+      background-color: white;
+    }
+    .welcome h2 {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+    }
+    .welcome p {
+      font-size: 1rem;
+      color: #555;
+      margin-bottom: 1.5rem;
+    }
+    .btn-primary {
+      background-color: #ff7f00;
+      color: white;
+      padding: 0.7rem 1.5rem;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    /* === Library Section === */
+    .library {
+      background-color: #bcd9f4;
+      padding: 2rem;
+      text-align: center;
+    }
+    .book-grid {
+  display: flex;
+  flex-wrap: nowrap; /* keep all books in a single row */
+  overflow-x: auto;  /* allow horizontal scroll if too many books */
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-bottom: 1rem; /* optional, space for scrollbar */
+}
+
+.book {
+  flex: 0 0 auto; /* prevents stretching, keeps fixed width */
+  width: 150px;   /* set a fixed width for each book */
+}
+
+    .book:hover {
+      transform: translateY(-5px);
+    }
+    .book img {
+      width: 100%;
+      border-radius: 5px;
+    }
+    .load-more {
+      margin-top: 2rem;
+      background-color: #ff7f00;
+      color: white;
+      border: none;
+      padding: 0.7rem 1.5rem;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    /* === Footer === */
+    footer {
+      background-color: #002b5c;
+      color: white;
+      padding: 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    footer div {
+      flex: 1;
+      min-width: 200px;
+    }
+    footer a {
+      color: white;
+      text-decoration: none;
+      display: block;
+      margin: 5px 0;
+    }
+    .social a {
+      margin-right: 10px;
+    }
+    
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+    }
+
+    .gallery img {
+      width: 200px;          /* fixed width for images */
+      height: 280px;         /* fixed height for consistency */
+      object-fit: cover;     /* crops image to fit */
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 600px) {
+      .gallery img {
+        width: 45%;           /* adjust for mobile */
+        height: auto;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">
+      <img src="image/1 (17).jpg" alt="Kids Reading Book Logo">
+    </div>
+
+    <div class="menu-toggle" id="mobile-menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="schools.html">Schools</a></li>
+      <li><a href="library.html">Library</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="login.html" class="login-btn">Login</a></li>
+    </ul>
+  </nav>
+  <!-- Welcome Section -->
+  <section class="welcome">
+    <h2>Welcome to our library</h2>
+    <p>Explore 1000+ award-winning titles from top children's book publishers around the world.</p>
+    <button class="btn-primary">Start Book Chat</button>
+  </section>
+
+  <!-- Library Section -->
+  <div class="gallery">
+    <img src="image/1 (1).jpg" alt="Book 1">
+    <img src="image/1 (2).jpg" alt="Book 2">
+    <img src="image/1 (3).jpg" alt="Book 3">
+    <img src="image/1 (4).jpg" alt="Book 4">
+    <img src="image/1 (5).jpg" alt="Book 5">
+    <img src="image/1 (6).jpg" alt="Book 6">
+    <img src="image/1 (7).jpg" alt="Book 7">
+    <img src="image/1 (8).jpg" alt="Book 8">
+    <img src="image/1 (9).jpg" alt="Book 9">
+    <img src="image/1 (10).jpg" alt="Book 10">
+  </div>
+    <button class="load-more">Load More</button>
+    
+  
+
+  <!-- Footer -->
+  <footer>
+    <div>
+      <h4>Kids Reading</h4>
+      <a href="#">About Us</a>
+      <a href="#">Library</a>
+      <a href="#">Pricing</a>
+      <a href="#">Blog</a>
+    </div>
+    <div>
+      <h4>Help</h4>
+      <a href="#">Support & FAQ</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Privacy</a>
+    </div>
+    <div class="social">
+      <h4>Follow Us</h4>
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+      <a href="#">Twitter</a>
+      <a href="#">YouTube</a>
+    </div>
+  </footer>
+
+  <script src="script.js">
+    const menuToggle = document.querySelector('#mobile-menu');
+const navLinks = document.querySelector('.nav-links');
+
+menuToggle.addEventListener('click', () => {
+  navLinks.classList.toggle('active');
+  menuToggle.classList.toggle('open');
+});
+
+    // Load More Button
+    const loadMoreBtn = document.querySelector(".load-more");
+    const bookGrid = document.querySelector(".book-grid");
+    let loadCount = 0;
+
+    loadMoreBtn.addEventListener("click", () => {
+      for (let i = 0; i < 6; i++) {
+        const book = document.createElement("div");
+        book.classList.add("book");
+        book.innerHTML = `<img src="https://picsum.photos/200/280?random=${Math.random()}" alt="book">`;
+        bookGrid.appendChild(book);
+      }
+      loadCount++;
+      if (loadCount >= 3) {
+        loadMoreBtn.disabled = true;
+        loadMoreBtn.textContent = "No More Books";
+      }
+    });
+
+  </script>
+</body>
+</html>
+
+

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kids' Reading Book | About</title>
+  <style>
+    /* === Reset & Base === */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.6;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* === Navbar === */
+    header {
+      background: #003366;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+    }
+
+    header h1 {
+      font-size: 1.4rem;
+    }
+
+    nav a {
+      margin: 0 1rem;
+      color: #fff;
+      font-weight: 500;
+    }
+
+    .login-btn {
+      background: #ff8800;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      color: #fff;
+      font-weight: 600;
+    }
+
+    /* === Sections === */
+    section {
+      padding: 3rem 2rem;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      flex-wrap: wrap;
+      background: #fff;
+    }
+
+    section:nth-child(even) {
+      background: #cde7f5;
+    }
+
+    .text {
+      flex: 1 1 400px;
+      padding: 1rem;
+    }
+
+    .text h2 {
+      color: #003366;
+      margin-bottom: 1rem;
+    }
+
+    .text p {
+      font-size: 1rem;
+      color: #333;
+    }
+
+    .image {
+      flex: 1 1 350px;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .image img, .image video {
+      width: 100%;
+      max-width: 400px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    /* === Footer === */
+    footer {
+      background: #003366;
+      color: #fff;
+      padding: 2rem 1rem;
+    }
+
+    .footer-container {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      margin-bottom: 1rem;
+    }
+
+    .footer-column {
+      flex: 1 1 200px;
+      margin: 0.5rem;
+    }
+
+    .footer-column h4 {
+      margin-bottom: 0.8rem;
+      font-size: 1rem;
+      border-bottom: 2px solid #ff8800;
+      display: inline-block;
+      padding-bottom: 0.3rem;
+    }
+
+    .footer-column a {
+      display: block;
+      margin: 0.3rem 0;
+      color: #fff;
+      font-size: 0.9rem;
+    }
+
+    .social a {
+      margin: 0 0.4rem;
+      color: #fff;
+      font-size: 1.2rem;
+    }
+
+    footer p {
+      text-align: center;
+      font-size: 0.85rem;
+      opacity: 0.9;
+    }
+
+    /* === Responsive === */
+    @media (max-width: 768px) {
+      nav {
+        display: none;
+      }
+
+      section {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .text, .image {
+        flex: 1 1 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- === Navbar === -->
+  <header>
+    <h1>Kids' Reading Book</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="schools.html">Schools</a>
+      <a href="library.html">Library</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="about.html">About</a>
+    </nav>
+    <a href="login.html" class="login-btn">Login</a>
+  </header>
+
+  <!-- === Story Section === -->
+  <section>
+    <div class="text">
+      <h2>This is how our story begins</h2>
+      <p>
+        In 2010, Readaloo founder Cody Neer began his journey to create
+        meaningful reading experiences for kids and families. Through his
+        passion for storytelling and technology, Kids’ Reading Book was born to
+        bring joy and connection through shared reading.
+      </p>
+      <p>
+        Today, our platform helps families read together anywhere in the world —
+        making storytime special again.
+      </p>
+    </div>
+    <div class="image">
+      <img src="image/1 (13).jpg" alt="Parent reading to child" />
+    </div>
+  </section>
+
+  <!-- === Books Section === -->
+  <section>
+    <div class="image">
+      <img src="image/1 (15).jpg" alt="Children's books" />
+    </div>
+    <div class="text">
+      <h2>Thousands of books for the whole family</h2>
+      <p>
+        Our collection brings families together through stories that inspire,
+        educate, and entertain. Whether you're looking for bedtime classics or
+        new adventures, Kids’ Reading Book helps make reading a fun family
+        activity.
+      </p>
+    </div>
+  </section>
+
+  <!-- === Storytime Section === -->
+  <section>
+    <div class="text">
+      <h2>Turn screen time into storytime</h2>
+      <p>
+        We help families transform their video calls into story sessions — so
+        loved ones can connect and read together, no matter the distance.
+        Discover the joy of storytelling and create memories that last a
+        lifetime.
+      </p>
+    </div>
+    <div class="image">
+      <img src="image/1 (18).jpg" alt="Child reading tablet" />
+    </div>
+  </section>
+
+  <!-- === Footer === -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-column">
+        <h4>Kids Reading</h4>
+        <a href="#">About us</a>
+        <a href="#">Library</a>
+        <a href="#">Pricing</a>
+        <a href="#">Blog</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>Help</h4>
+        <a href="#">Support & FAQ</a>
+        <a href="#">Terms of service</a>
+        <a href="#">Privacy</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>Social Media</h4>
+        <div class="social">
+          <a href="#">📘</a>
+          <a href="#">📷</a>
+          <a href="#">🐦</a>
+          <a href="#">▶️</a>
+        </div>
+      </div>
+    </div>
+    <p>© 2025 KidsReading. All rights reserved.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kids' Reading Book | Login</title>
+  <style>
+    /* === Reset & Base === */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f4f8fb;
+      color: #333;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* === Navbar === */
+    header {
+      background: #003366;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+    }
+
+    header h1 {
+      font-size: 1.4rem;
+    }
+
+    nav a {
+      margin: 0 1rem;
+      color: #fff;
+      font-weight: 500;
+    }
+
+    .login-btn {
+      background: #ff8800;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      color: #fff;
+      font-weight: 600;
+    }
+
+    /* === Login Section === */
+    .login-section {
+      background: #cde7f5;
+      text-align: center;
+      padding: 4rem 1rem;
+    }
+
+    .login-section h2 {
+      color: #003366;
+      font-size: 1.8rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .login-section p {
+      font-size: 1rem;
+      margin-bottom: 2rem;
+      color: #333;
+    }
+
+    .social-btn {
+      display: block;
+      margin: 0.5rem auto;
+      width: 260px;
+      padding: 0.7rem;
+      border: none;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 0.95rem;
+    }
+
+    .google {
+      background: #fff;
+      color: #333;
+      border: 1px solid #ccc;
+    }
+
+    .apple {
+      background: #000;
+      color: #fff;
+    }
+
+    .or {
+      margin: 1.5rem 0;
+      font-weight: bold;
+      color: #003366;
+    }
+
+    form {
+      max-width: 320px;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    input {
+      width: 100%;
+      padding: 0.8rem;
+      margin-bottom: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+
+    .start-btn {
+      display: block;
+      width: 100%;
+      padding: 0.8rem;
+      background: #ff8800;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      font-size: 1rem;
+      cursor: pointer;
+      margin-bottom: 1rem;
+    }
+
+    .login-section small {
+      display: block;
+      margin-top: 0.5rem;
+      color: #003366;
+    }
+
+    .login-section a {
+      color: #ff8800;
+      font-weight: 600;
+    }
+
+    /* === Footer === */
+    footer {
+      background: #003366;
+      color: #fff;
+      padding: 2rem 1rem;
+    }
+
+    .footer-container {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      margin-bottom: 1rem;
+    }
+
+    .footer-column {
+      flex: 1 1 200px;
+      margin: 0.5rem;
+    }
+
+    .footer-column h4 {
+      margin-bottom: 0.8rem;
+      font-size: 1rem;
+      border-bottom: 2px solid #ff8800;
+      display: inline-block;
+      padding-bottom: 0.3rem;
+    }
+
+    .footer-column a {
+      display: block;
+      margin: 0.3rem 0;
+      color: #fff;
+      font-size: 0.9rem;
+    }
+
+    .social a {
+      margin: 0 0.4rem;
+      color: #fff;
+      font-size: 1.2rem;
+    }
+
+    footer p {
+      text-align: center;
+      font-size: 0.85rem;
+      opacity: 0.9;
+    }
+
+    /* === Responsive === */
+    @media (max-width: 768px) {
+      nav {
+        display: none;
+      }
+
+      .footer-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- === Navbar === -->
+  <header>
+    <h1>Kids' Reading Book</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="schools.html">Schools</a>
+      <a href="library.html">Library</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="about.html">About</a>
+    </nav>
+    <a href="login.html" class="login-btn">Login</a>
+  </header>
+
+  <!-- === Login Section === -->
+  <section class="login-section">
+    <h2>Start Your Free Trial Now!</h2>
+    <p>Sign up now to claim your FREE 7-day trial of KidsReading Gold!</p>
+
+    <button class="social-btn google">Continue with Google</button>
+    <button class="social-btn apple">Continue with Apple</button>
+
+    <div class="or">OR</div>
+
+    <form>
+      <input type="email" placeholder="Email" required />
+      <input type="password" placeholder="Password" required />
+      <button class="start-btn">START READING</button>
+    </form>
+
+    <small>
+      By continuing, you agree to our <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>.
+    </small>
+    <small>Need help logging in? <a href="#">Click here</a></small>
+    <small>New to KidsReading? <a href="#">Sign Up</a></small>
+  </section>
+
+  <!-- === Footer === -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-column">
+        <h4>Kids Reading</h4>
+        <a href="#">About us</a>
+        <a href="#">Library</a>
+        <a href="#">Pricing</a>
+        <a href="#">Blog</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>Help</h4>
+        <a href="#">Support & FAQ</a>
+        <a href="#">Terms of service</a>
+        <a href="#">Privacy</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>Social Media</h4>
+        <div class="social">
+          <a href="#">📘</a>
+          <a href="#">📷</a>
+          <a href="#">🐦</a>
+          <a href="#">▶️</a>
+        </div>
+      </div>
+    </div>
+    <p>© 2025 KidsReading. All rights reserved.</p>
+  </footer>
+</body>
+</html>

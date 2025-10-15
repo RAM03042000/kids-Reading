@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kids' Reading Book | Pricing</title>
+  <style>
+    /* ===== Reset & Base ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.6;
+      background-color: #f4f8fb;
+      color: #333;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* ===== Navbar ===== */
+    header {
+      background: #003366;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+    }
+
+    header h1 {
+      font-size: 1.4rem;
+    }
+
+    nav a {
+      margin: 0 1rem;
+      color: #fff;
+      font-weight: 500;
+    }
+
+    .login-btn {
+      background: #ff8800;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      color: #fff;
+      font-weight: 600;
+    }
+
+    /* ===== Hero / Plans Section ===== */
+    .plans-section {
+      text-align: center;
+      background: #cde7f5;
+      padding: 3rem 1rem;
+    }
+
+    .plans-section h2 {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+      color: #003366;
+    }
+
+    .plan-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .plan {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      width: 280px;
+      padding: 2rem 1rem;
+    }
+
+    .plan h3 {
+      color: #003366;
+      margin-bottom: 1rem;
+    }
+
+    .plan ul {
+      list-style: none;
+      text-align: left;
+      margin: 1rem 0;
+    }
+
+    .plan ul li {
+      margin: 0.6rem 0;
+    }
+
+    .plan ul li::before {
+      content: "✔️ ";
+    }
+
+    .plan ul li.inactive::before {
+      content: "❌ ";
+    }
+
+    .price {
+      font-weight: bold;
+      font-size: 1.1rem;
+      color: #003366;
+      margin: 1rem 0;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.7rem 1.2rem;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    .btn-outline {
+      border: 2px solid #003366;
+      color: #003366;
+    }
+
+    .btn-primary {
+      background: #ff8800;
+      color: #fff;
+    }
+
+    /* ===== Gold Perks Section ===== */
+    .perks {
+      background: #0b2e5f;
+      color: #fff;
+      text-align: center;
+      padding: 3rem 1rem;
+    }
+
+    .perks h3 {
+      margin-bottom: 2rem;
+      font-size: 1.6rem;
+    }
+
+    .perk-items {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 2rem;
+    }
+
+    .perk {
+      max-width: 250px;
+      text-align: center;
+    }
+
+    .perk img {
+      width: 80px;
+      height: 80px;
+      margin-bottom: 1rem;
+    }
+
+    .perk h4 {
+      color: #ffcc33;
+      margin-bottom: 0.5rem;
+    }
+
+    .get-started-btn {
+      background: #ff8800;
+      color: #fff;
+      padding: 0.8rem 1.5rem;
+      border-radius: 8px;
+      margin-top: 2rem;
+      display: inline-block;
+      font-weight: bold;
+    }
+
+    /* ===== FAQ Section ===== */
+    .faq {
+      background: #cde7f5;
+      padding: 3rem 1rem;
+    }
+
+    .faq h3 {
+      text-align: center;
+      margin-bottom: 2rem;
+      color: #003366;
+    }
+
+    .faq-item {
+      background: #fff;
+      margin: 0.7rem auto;
+      padding: 1rem;
+      border-radius: 6px;
+      max-width: 700px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    .faq-item h4 {
+      display: flex;
+      align-items: center;
+      color: #003366;
+    }
+
+    .faq-item h4::before {
+      content: "➕ ";
+      color: #ff8800;
+      margin-right: 8px;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      background: #003366;
+      color: #fff;
+      text-align: center;
+      padding: 1.5rem 1rem;
+      font-size: 0.9rem;
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 768px) {
+      nav {
+        display: none;
+      }
+      .plan-container, .perk-items {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ===== Navbar ===== -->
+  <header>
+    <h1>Kids' Reading Book</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="schools.html">Schools</a>
+      <a href="library.html">Library</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="about.html">About</a>
+    </nav>
+    <a href="login.html" class="login-btn">Login</a>
+  </header>
+
+  <!-- ===== Plans Section ===== -->
+  <section class="plans-section">
+    <h2>Enjoy (way) more with KidsReading Gold</h2>
+    <p>Take advantage of our Gold Family Plan to experience all the benefits KidsReading has to offer.</p>
+
+    <div class="plan-container">
+      <div class="plan">
+        <h3>Free Plan</h3>
+        <ul>
+          <li>BookChat with the ones you love</li>
+          <li>Limited Library Access</li>
+          <li class="inactive">Create Customized Bookshelves</li>
+          <li class="inactive">Bookmarks</li>
+          <li class="inactive">Share Gold with a Friend</li>
+        </ul>
+        <p class="price">FREE Forever</p>
+        <a href="#" class="btn btn-outline">STAY FREE</a>
+      </div>
+
+      <div class="plan">
+        <h3>Gold Family Plan</h3>
+        <ul>
+          <li>BookChat with the ones you love</li>
+          <li>Full Library Access</li>
+          <li>Create Customized Bookshelves</li>
+          <li>Bookmarks</li>
+          <li>Share Gold with Family</li>
+        </ul>
+        <p class="price">$14.99/month<br>$119.99/year</p>
+        <a href="#" class="btn btn-primary">FAMILY GOLD</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Gold Plan Perks ===== -->
+  <section class="perks">
+    <h3>Gold Plan Perks</h3>
+    <div class="perk-items">
+      <div class="perk">
+        <img src="image/1 (18).jpg" alt="Bookshelf" />
+        <h4>Create Customized Bookshelves</h4>
+        <p>Keep track of books and organize them into collections for easy access.</p>
+      </div>
+      <div class="perk">
+        <img src="image/1 (16).jpg" alt="Bookmark" />
+        <h4>Save Your Spot</h4>
+        <p>Never lose your place with automatic bookmarks that save your reading progress.</p>
+      </div>
+      <div class="perk">
+        <img src="image/1 (15).jpg" alt="Share" />
+        <h4>Share Gold with Family</h4>
+        <p>Give up to 4 people access to your Gold plan, each with their own reading profiles.</p>
+      </div>
+    </div>
+    <a href="#" class="get-started-btn">GET STARTED FOR FREE</a>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="faq">
+    <h3>Frequently Asked Questions</h3>
+    <div class="faq-item"><h4>What are the benefits of upgrading to a Gold Membership?</h4></div>
+    <div class="faq-item"><h4>What is the difference between a Gold Plan and a Gold Family Plan?</h4></div>
+    <div class="faq-item"><h4>How do I add/remove members to my Gold Family Plan?</h4></div>
+    <div class="faq-item"><h4>Can a Free Member BookChat with a Gold Member?</h4></div>
+    <div class="faq-item"><h4>Is there any time limit for reading sessions?</h4></div>
+    <div class="faq-item"><h4>Is a credit card required for a Free Membership?</h4></div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <p>© 2025 KidsReading. All rights reserved. | Terms of Service | Privacy Policy</p>
+  </footer>
+</body>
+</html>

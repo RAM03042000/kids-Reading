@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>schools </title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* ===== Hero ===== */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background: #092f5f;
+  color: #fff;
+  padding: 3rem 2rem;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  max-width: 450px;
+}
+
+.hero-text h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.hero-text p {
+  margin-bottom: 1.5rem;
+}
+
+.hero-video video {
+  width: 400px;
+  border-radius: 10px;
+}
+
+/* ===== Buttons ===== */
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-orange {
+  background: #ff6b00;
+  color: #fff;
+}
+
+.btn-orange:hover {
+  background: #ff8533;
+}
+
+/* ===== Roles ===== */
+.roles {
+  text-align: center;
+  padding: 3rem 1rem;
+  background: #0a2b5e;
+  color: #fff;
+}
+
+.role-cards {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+  gap: 2rem;
+}
+
+.card {
+  background: #fff;
+  color: #000;
+  border-radius: 10px;
+  padding: 1.5rem;
+  width: 280px;
+  text-align: center;
+}
+
+.card img {
+  width: 80px;
+  margin-bottom: 1rem;
+}
+
+/* ===== Steps ===== */
+.steps {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: #f4f4f9;
+}
+
+.step-list {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+  gap: 2rem;
+}
+
+.step {
+  width: 280px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.step img {
+  width: 100px;
+  margin: 1rem 0;
+}
+
+/* ===== Footer ===== */
+.footer {
+  background: #001f3f;
+  color: #fff;
+  padding: 2rem;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.footer a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.copy {
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-video video {
+    width: 90%;
+  }
+
+  .role-cards,
+  .step-list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">
+      <img src="image/1 (17).jpg" alt="Logo" />
+    </div>
+    <div class="menu-toggle" id="mobile-menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="schools.html">Schools</a></li>
+      <li><a href="library.html">Library</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="login.html" class="login-btn">Login</a></li>
+    </ul>
+  </nav>
+  <!-- ===== Hero Section ===== -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Introducing the Guest Reader Program</h1>
+      <p>Our FREE program combines video chat technology with over 1,000 interactive, digitized books to help volunteers read to their child’s class anytime, from anywhere.</p>
+      <a href="#" class="btn btn-orange">Learn More</a>
+    </div>
+    <div class="hero-video">
+      <video controls poster="https://cdn.pixabay.com/photo/2015/03/26/09/41/girl-690293_960_720.jpg">
+        <source src="demo.mp4" type="video/mp4" />
+      </video>
+    </div>
+  </section>
+
+  <!-- ===== Role Cards Section ===== -->
+  <section class="roles">
+    <h2>How will you use the program?</h2>
+    <div class="role-cards">
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/2922/2922510.png" alt="Parent" />
+        <h3>I’m a parent/guardian</h3>
+        <p>Wanting to share this program with my child’s class.</p>
+        <a href="#" class="btn btn-orange">Share Details</a>
+      </div>
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/1995/1995574.png" alt="Teacher" />
+        <h3>I’m a teacher</h3>
+        <p>Excited to use this program in my classroom.</p>
+        <a href="#" class="btn btn-orange">Learn More</a>
+      </div>
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3206/3206812.png" alt="Administrator" />
+        <h3>I’m an administrator</h3>
+        <p>Seeking further information on behalf of my school or district.</p>
+        <a href="#" class="btn btn-orange">Reach Out</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Steps Section ===== -->
+  <section class="steps">
+    <h2>Getting started is easy as 1-2-read!</h2>
+    <div class="step-list">
+      <div class="step">
+        <h4>Step 1</h4>
+        <img src="image/Copy of volunteer1.251db513.webp" alt="Account" />
+        <h3>Set up your FREE account</h3>
+        <p>Sign up using the Teacher Code located on the Guest Reader Program flyer sent home by your child’s teacher.</p>
+      </div>
+      <div class="step">
+        <h4>Step 2</h4>
+        <img src="image/Copy of volunteer2.27d01cdf.webp" alt="Clock" />
+        <h3>Choose a timeslot</h3>
+        <p>Teachers set their schedule—pick your favorite slot and join for storytime reading.</p>
+      </div>
+      <div class="step">
+        <h4>Step 3</h4>
+        <img src="image/Copy of pricing-22.0265d8e4.png" alt="Storytime" />
+        <h3>Enjoy story time together!</h3>
+        <p>Join from anywhere to read aloud and share stories with students.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer-links">
+      <div>
+        <h3>Kids’ Reading</h3>
+        <a href="#">About us</a><br>
+        <a href="#">Library</a><br>
+        <a href="#">Pricing</a><br>
+        <a href="#">Blog</a>
+      </div>
+      <div>
+        <h3>Help</h3>
+        <a href="#">Support & FAQ</a><br>
+        <a href="#">Terms of Service</a><br>
+        <a href="#">Privacy Policy</a>
+      </div>
+      <div>
+        <h3>Social Media</h3>
+        <a href="#">Facebook</a> | 
+        <a href="#">Twitter</a> | 
+        <a href="#">Instagram</a>
+      </div>
+    </div>
+    <p class="copy">© 2025 Kids’ Reading Book. All rights reserved.</p>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
